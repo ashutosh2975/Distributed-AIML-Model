@@ -1,0 +1,54 @@
+{
+  "node_id": "worker1",
+  "communication_events": [
+    {
+      "event": "upload",
+      "timestamp": 1757907078.734695,
+      "file_size_mb": 2.2577,
+      "duration_sec": 0.0887,
+      "throughput_mbps": 213.4274,
+      "direction": "upload",
+      "status": "success",
+      "error_msg": ""
+    }
+  ],
+  "system_stats": [
+    {
+      "timestamp": 1757907078.645117,
+      "cpu_percent": 0.0,
+      "cpu_per_core": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ram_percent": 81.1,
+      "ram_used_gb": 3.06,
+      "ram_total_gb": 8.0,
+      "disk_io": {
+        "read_count": 109336646,
+        "write_count": 30140407,
+        "read_bytes": 2546780708864,
+        "write_bytes": 724953845760,
+        "read_time": 61791393,
+        "write_time": 2276126
+      },
+      "network_io": {
+        "bytes_sent": 4385287168,
+        "bytes_recv": 4457149440,
+        "packets_sent": 23701764,
+        "packets_recv": 163345624,
+        "errin": 0,
+        "errout": 0,
+        "dropin": 0,
+        "dropout": 0
+      }
+    }
+  ],
+  "start_time": 1757907078.645056,
+  "version": "v2_distributed"
+}

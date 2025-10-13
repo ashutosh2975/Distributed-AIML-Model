@@ -1,0 +1,4 @@
+2025-08-18 06:24:02,026 - INFO - Starting training run: 20250818-062402
+2025-08-18 06:24:02,027 - INFO - Arguments: Namespace(epochs=1, batch_size=1, lr=0.001, val_split=0.5, target_shape=[64, 128, 128], seed=42)
+2025-08-18 06:24:02,034 - INFO - Found 110 series folders in D:\Projects\dai\data\subset_data\series
+2025-08-18 06:24:02,160 - ERROR - No series with matching segmentation masks found. Exiting.

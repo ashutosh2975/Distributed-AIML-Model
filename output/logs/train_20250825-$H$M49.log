@@ -1,0 +1,16 @@
+2025-08-25 23:42:51,176 - INFO - ===== Running Build Model Tests =====
+2025-08-25 23:42:51,176 - INFO - === Testing data_processing.py ===
+2025-08-25 23:42:51,183 - INFO - Using series_id: 1.2.826.0.1.3680043.8.498.12427930128533148989436011949311706348
+2025-08-25 23:42:53,414 - INFO - Volume shape: (120, 448, 392)
+2025-08-25 23:42:53,416 - DEBUG - NO mask for 1.2.826.0.1.3680043.8.498.12427930128533148989436011949311706348
+2025-08-25 23:42:53,416 - INFO - Cached file: None
+2025-08-25 23:42:53,421 - INFO - === Testing dataset.py ===
+2025-08-25 23:42:53,422 - ERROR - No cached npz files found! Run data_processing first.
+2025-08-25 23:42:53,422 - INFO - === Testing model.py ===
+2025-08-25 23:42:55,456 - INFO - Input: torch.Size([1, 1, 64, 128, 128]), Output: torch.Size([1, 1, 64, 128, 128])
+2025-08-25 23:42:55,469 - INFO - === Testing metrics.py ===
+2025-08-25 23:42:55,527 - INFO - Dice coefficient: 0.4993
+2025-08-25 23:42:55,538 - INFO - Loss: 0.6534
+2025-08-25 23:42:55,539 - INFO - === Testing eval.py ===
+2025-08-25 23:42:55,539 - ERROR - No cached npz files found! Run data_processing first.
+2025-08-25 23:42:55,540 - INFO - ===== All tests finished =====

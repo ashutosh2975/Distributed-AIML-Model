@@ -1,0 +1,68 @@
+{
+  "aggregation_events": [
+    {
+      "round": 2,
+      "timestamp": 1757907092.4843612,
+      "client_count": 2,
+      "model_size_mb": 2.2568,
+      "duration_sec": 0.0733,
+      "throughput_mbps": 516.3024,
+      "success": true,
+      "error_msg": ""
+    }
+  ],
+  "client_connections": [
+    {
+      "node_id": "worker1",
+      "action": "upload",
+      "timestamp": 1757907078.3698745,
+      "file_size_mb": 2.2577,
+      "success": true,
+      "error_msg": ""
+    },
+    {
+      "node_id": "worker2",
+      "action": "upload",
+      "timestamp": 1757907092.4008238,
+      "file_size_mb": 2.2576,
+      "success": true,
+      "error_msg": ""
+    }
+  ],
+  "system_stats": [
+    {
+      "timestamp": 1757907083.6006093,
+      "cpu_percent": 2.5,
+      "memory_percent": 83.9,
+      "disk_usage_percent": 8.3,
+      "net_io": {
+        "bytes_sent": 65383662,
+        "bytes_recv": 79257329,
+        "packets_sent": 141737,
+        "packets_recv": 155485,
+        "errin": 0,
+        "errout": 0,
+        "dropin": 0,
+        "dropout": 0
+      }
+    },
+    {
+      "timestamp": 1757907099.116913,
+      "cpu_percent": 3.4,
+      "memory_percent": 84.0,
+      "disk_usage_percent": 8.3,
+      "net_io": {
+        "bytes_sent": 66989707,
+        "bytes_recv": 83262946,
+        "packets_sent": 145778,
+        "packets_recv": 160444,
+        "errin": 0,
+        "errout": 0,
+        "dropin": 0,
+        "dropout": 0
+      }
+    }
+  ],
+  "start_time": 1757907073.557236,
+  "version": "v2_distributed"
+}

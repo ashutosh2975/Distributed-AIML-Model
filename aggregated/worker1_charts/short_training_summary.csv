@@ -1,0 +1,7 @@
+Metric,Value
+Max Validation Accuracy (%),49.23
+Average Train Loss,0.8903
+Average Validation Loss,0.5633
+Average CPU Usage (%),37.20
+Average RAM Used (GB),3.92
+Average Swap Used (GB),8.29

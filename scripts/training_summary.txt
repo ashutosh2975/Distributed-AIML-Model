@@ -1,0 +1,8 @@
+Train Loss (Min, Max, Avg): 0.7365, 1.0384, 0.8163
+Validation Loss (Min, Max, Avg): 0.5464, 0.7129, 0.5736
+Validation Accuracy (Min, Max, Avg): 34.49%, 77.05%, 63.48%
+CPU Usage (Min, Max, Avg): 42.20%, 97.50%, 82.38%
+RAM Used (Min, Max, Avg): 5.56 GB, 6.76 GB, 5.96 GB
+Swap Used (Min, Max, Avg): 0.47 GB, 1.13 GB, 0.54 GB
+Disk Read (Min, Max, Avg): 120826.93 MB, 121860.90 MB, 121232.77 MB
+Disk Write (Min, Max, Avg): 129389.15 MB, 129600.91 MB, 129455.46 MB
